@@ -24,3 +24,186 @@ export const navigation = [
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
 ];
+
+
+
+export const projects: Project[] = [
+  {
+    id: "quadra-leaf",
+    number: "01",
+    name: "Quadra Leaf",
+    category: "AI & Machine Learning",
+    type: "Research Project",
+    period: "September 2025 – April 2026",
+    description:
+      "AI-based hydroponic lettuce spoilage detection and shelf-life prediction using a multi-modal deep learning framework.",
+    technologies: [
+      "Python",
+      "TensorFlow",
+      "MobileNetV2",
+      "Computer Vision",
+      "Machine Learning",
+    ],
+    image: "/images/projects/quadra-leaf.png",
+    accent: "#c5fa45",
+    featured: true,
+  },
+  {
+    id: "retail-rush",
+    number: "02",
+    name: "RetailRush",
+    category: "Full-Stack Development",
+    type: "Web Application",
+    period: "June 2024 – October 2024",
+    description:
+      "A MERN-stack e-commerce application with customer and admin functionality, product reviews, ratings and filtering.",
+    technologies: [
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Tailwind CSS",
+    ],
+    image: "/images/projects/retail-rush.png",
+    accent: "#ff9b48",
+    featured: false,
+  },
+  {
+    id: "feed-forward",
+    number: "03",
+    name: "FeedForward",
+    category: "Mobile Development",
+    type: "Mobile Application",
+    period: "February 2024 – May 2024",
+    description:
+      "A mobile application connecting donors with students requiring meal support, including volunteer coordination and scheduling.",
+    technologies: [
+      "React Native",
+      "Figma",
+    ],
+    image: "/images/projects/feed-forward.png",
+    accent: "#c5fa45",
+    featured: false,
+  },
+
+  {
+    id: "cloud-food-ordering",
+    number: "04",
+    name: "Cloud-Native Food Ordering",
+    category: "Cloud & Microservices",
+    type: "Distributed System",
+    period: "",
+
+    description:
+      "A cloud-native food ordering and delivery system built using a microservices architecture with independently managed services.",
+
+    highlights: [
+      "Independent restaurant and order services",
+      "Delivery management",
+      "User authentication",
+      "Payment handling",
+      "RESTful and message-based communication",
+      "Docker containerization",
+      "Kubernetes deployment support",
+      "Separate database handling for services",
+    ],
+
+    technologies: [
+      "Java",
+      "Spring Boot",
+      "Docker",
+      "Kubernetes",
+      "REST APIs",
+      "Microservices",
+    ],
+
+    image: "/images/projects/cloud-food-ordering.png",
+    accent: "#60a5fa",
+    featured: false,
+  },
+
+  {
+    id: "countries-explorer",
+    number: "05",
+    name: "REST Countries Explorer",
+    category: "Frontend Development",
+    type: "Web Application",
+    period: "",
+
+    description:
+      "An interactive React application for exploring countries worldwide using the REST Countries API, with advanced filtering and responsive design.",
+
+    highlights: [
+      "Search by country name",
+      "Filter by region and language",
+      "Detailed country profiles",
+      "User login and registration",
+      "Light and dark modes",
+      "Favorites using local storage",
+      "Responsive mobile-friendly interface",
+      "Deployed on Vercel",
+    ],
+
+    technologies: [
+      "React",
+      "JavaScript",
+      "Tailwind CSS",
+      "REST API",
+      "Vercel",
+    ],
+
+    image: "/images/projects/countries-explorer.png",
+    accent: "#2dd4bf",
+    featured: false,
+  },
+
+  {
+    id: "finance-tracker",
+    number: "06",
+    name: "Personal Finance Tracker",
+    category: "Backend Development",
+    type: "RESTful API",
+    period: "",
+
+    description:
+      "A secure RESTful API for managing personal financial records, expenses, budgets and spending analysis.",
+
+    highlights: [
+      "Personal financial record management",
+      "Expense and budget management",
+      "Spending analysis",
+      "RESTful CRUD endpoints",
+      "Server-side request processing",
+      "API testing with Postman",
+      "Focus on secure access and data integrity",
+    ],
+
+    technologies: [
+      "Node.js",
+      "Express.js",
+      "REST API",
+      "Postman",
+      "JavaScript",
+    ],
+
+    image: "/images/projects/finance-tracker.png",
+    accent: "#eab308",
+    featured: false,
+  },
+
+];
+
+export interface Project {
+  id: string;
+  number: string;
+  name: string;
+  category: string;
+  type: string;
+  period: string;
+  description: string;
+  highlights?: string[];
+  technologies: string[];
+  image: string;
+  accent: string;
+  featured: boolean;
+}
