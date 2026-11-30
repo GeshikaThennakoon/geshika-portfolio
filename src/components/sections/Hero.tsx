@@ -25,7 +25,7 @@ export default function Hero() {
     <MotionConfig reducedMotion="user">
       <section
         id="home"
-        className="mx-auto max-w-[1440px] px-6 pb-12 pt-10 md:px-12 lg:pt-16"
+        className="mx-auto max-w-[1440px] px-6 pb-12 pt-10 md:px-12 lg:pt-8"
       >
         <div className="grid items-center gap-10 lg:grid-cols-[1.15fr_1fr]">
 
@@ -37,7 +37,7 @@ export default function Hero() {
           >
 
             {/* Role Badge */}
-            <div className="mb-8 inline-flex items-center gap-3 rounded-full border border-[#c5fa45]/20 bg-[#c5fa45]/5 px-4 py-2">
+            <div className="mb-6 inline-flex items-center gap-3 rounded-full border border-[#c5fa45]/20 bg-[#c5fa45]/5 px-4 py-2">
 
               <span className="h-2 w-2 animate-pulse rounded-full bg-[#c5fa45]" />
 
@@ -48,24 +48,24 @@ export default function Hero() {
             </div>
 
             {/* Main Heading */}
-            <h1 className="text-[clamp(3.5rem,7vw,7rem)] font-bold leading-[0.95] tracking-[-0.065em]">
+            <h1 className="text-[clamp(3rem,6vw,6rem)] font-bold leading-[0.95] tracking-[-0.065em]">
 
               <span className="block text-white">
                 Hello, I&apos;m
               </span>
 
-              <span className="gradient-text block">
+              <span className="gradient-text block w-fit">
                 {profile.firstName}.
               </span>
 
             </h1>
 
-            <p className="mt-5 text-sm uppercase tracking-[0.4em] text-zinc-500">
+            <p className="mt-3 text-sm uppercase tracking-[0.4em] text-zinc-500">
               {profile.lastName}
             </p>
 
             {/* Description */}
-            <p className="mt-8 text-xl text-zinc-400 md:text-2xl">
+            <p className="mt-6 text-xl text-zinc-400 md:text-2xl">
 
               Creative by nature.
 
@@ -75,12 +75,12 @@ export default function Hero() {
 
             </p>
 
-            <p className="mt-5 max-w-md text-base leading-8 text-zinc-400">
+            <p className="mt-4 max-w-md text-base leading-8 text-zinc-400">
               {profile.description}
             </p>
 
             {/* Action Buttons */}
-            <div className="mt-9 flex flex-wrap gap-4">
+            <div className="mt-6 flex flex-wrap gap-4">
 
               <a
                 href="#projects"
@@ -107,7 +107,7 @@ export default function Hero() {
             </div>
 
             {/* Social Links */}
-            <div className="mt-9 flex flex-wrap items-center gap-6">
+            <div className="mt-6 flex flex-wrap items-center gap-6">
 
               <a
                 href={profile.github}
@@ -152,7 +152,7 @@ export default function Hero() {
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="bento-card relative min-h-[420px] bg-[#10130e] md:min-h-[550px]"
+            className="bento-card relative min-h-[350px] bg-[#080808] sm:min-h-[440px] lg:min-h-[480px]"
           >
 
             {/* Background Effects */}
@@ -169,7 +169,7 @@ export default function Hero() {
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 45vw"
-              className="object-contain p-8 md:p-12"
+              className="object-cover object-[center_35%]"
             />
 
             {/* Overlay Gradient */}
@@ -212,7 +212,7 @@ export default function Hero() {
         </div>
 
         {/* Scroll Indicator */}
-        <div className="mt-16 flex items-center justify-between border-t border-white/10 pt-6">
+        <div className="mt-8 flex items-center justify-between border-t border-white/10 pt-6">
 
           <span className="text-[10px] uppercase tracking-[0.25em] text-zinc-500">
             Scroll to explore
