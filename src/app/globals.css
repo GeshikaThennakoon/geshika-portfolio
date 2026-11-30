@@ -1,26 +1,156 @@
+
 @import "tailwindcss";
 
+/* =========================
+   Design Tokens
+========================= */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #070807;
+  --surface: #131313;
+  --surface-light: #1a1c17;
+
+  --foreground: #f5f5f5;
+  --muted: #92958d;
+
+  --accent: #c5fa45;
+  --accent-secondary: #ff9b48;
+
+  --border: #282c22;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* =========================
+   Global Styles
+========================= */
+
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
 }
 
 body {
+  margin: 0;
+  min-height: 100vh;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-space), sans-serif;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--background);
+}
+
+/* =========================
+   Gradient Typography
+========================= */
+
+.gradient-text {
+  background: linear-gradient(
+    100deg,
+    #c5fa45 0%,
+    #e0d94a 50%,
+    #ff9b48 100%
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* =========================
+   Bento Cards
+========================= */
+
+.bento-card {
+  position: relative;
+  overflow: hidden;
+
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.bento-card:hover {
+  border-color: rgba(197, 250, 69, 0.4);
+
+  box-shadow:
+    0 0 40px rgba(197, 250, 69, 0.05);
+
+  transform: translateY(-3px);
+}
+
+/* =========================
+   Background Grid
+========================= */
+
+.grid-background {
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px
+    );
+
+  background-size: 40px 40px;
+}
+
+/* =========================
+   Scrollbar
+========================= */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #444b32;
+  border-radius: 10px;
+}
+
+/* =========================
+   Accessibility
+========================= */
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
