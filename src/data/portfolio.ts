@@ -207,3 +207,132 @@ export interface Project {
   accent: string;
   featured: boolean;
 }
+
+
+export const about = {
+  headline:
+    "Driven by curiosity. Inspired by technology.",
+
+  introduction:
+    "I'm a motivated and detail-oriented Software Engineer with hands-on experience in software development, backend development, API integration and database management.",
+
+  description:
+    "My journey combines professional software engineering, full-stack application development and academic research in artificial intelligence. I enjoy solving technical challenges, collaborating with development teams and building reliable software solutions.",
+
+  passion:
+    "I believe in continuous learning, thoughtful engineering and creating technology that makes a meaningful difference.",
+
+  strengths: [
+    "Problem Solving",
+    "Continuous Learning",
+    "Team Collaboration",
+    "Adaptability",
+    "Clean Code",
+    "Attention to Detail",
+  ],
+};
+
+export const experience = [
+  {
+    id: "iiml",
+    company: "IIML (Pvt) Ltd",
+    role: "Trainee Software Engineer",
+    period: "October 2025 – Present",
+    current: true,
+    color: "#c5fa45",
+
+    description:
+      "Contributing to enterprise software development, system integrations and business application enhancements.",
+
+    responsibilities: [
+      "Developing and maintaining web application features using Python, MERN Stack and Spring Boot.",
+      "Building responsive interfaces using React, JavaScript, HTML and CSS.",
+      "Assisting in the development of RESTful APIs and backend services.",
+      "Managing application data using MongoDB and implementing CRUD operations.",
+      "Integrating frontend components with backend services.",
+      "Identifying software bugs, debugging issues and optimizing existing features.",
+      "Refactoring code to improve maintainability and application performance.",
+      "Participating in Agile development activities, requirement analysis and technical discussions.",
+    ],
+
+    technologies: [
+      "React",
+      "Node.js",
+      "Express.js",
+      "Python",
+      "Spring Boot",
+      "MongoDB",
+      "Git",
+      "GitHub",
+    ],
+  },
+  {
+    id: "realpos",
+    company: "RealPOS (Pvt) Ltd",
+    role: "Intern Web Developer",
+    period: "September 2024 – March 2025",
+    current: false,
+    color: "#ff9b48",
+
+    description:
+      "Completed a six-month internship focused on full-stack web development, responsive interfaces and database operations.",
+
+    responsibilities: [
+      "Developed and maintained web applications using PHP, HTML, CSS, JavaScript and Bootstrap.",
+      "Implemented responsive interfaces for desktop and mobile devices.",
+      "Developed SQL queries and CRUD operations using MySQL.",
+      "Implemented server-side functionality and integrated frontend components with backend processes.",
+      "Performed client-side and server-side data validation.",
+    ],
+
+    technologies: [
+      "PHP",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MySQL",
+      "SQL",
+    ],
+  },
+];
+
+export const education = [
+  {
+    id: "sliit",
+    institution:
+      "Sri Lanka Institute of Information Technology",
+
+    shortName: "SLIIT",
+
+    qualification:
+      "BSc (Hons) in Information Technology",
+
+    specialization: "Software Engineering",
+
+    period: "2022 – 2026",
+
+    description:
+      "Academic studies in software engineering, full-stack development, databases and artificial intelligence research.",
+
+    color: "#c5fa45",
+  },
+  {
+    id: "taxila",
+    institution: "Taxila Central College, Horana",
+
+    shortName: "Taxila Central College",
+
+    qualification: "GCE Advanced Level",
+
+    specialization: "Physical Science Stream",
+
+    period: "2020",
+
+    description:
+      "Physical Science education providing a foundation in analytical thinking and problem-solving.",
+
+    color: "#ff9b48",
+  },
+];
+
