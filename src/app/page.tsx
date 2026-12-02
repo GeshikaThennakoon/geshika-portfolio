@@ -1,5 +1,6 @@
 
 import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
 
 import Hero from "@/components/sections/Hero";
 import Projects from "@/components/sections/Projects";
@@ -8,6 +9,7 @@ import TechStack from "@/components/sections/TechStack";
 import About from "@/components/sections/About";
 import Experience from "@/components/sections/Experience";
 import Education from "@/components/sections/Education";
+import Contact from "@/components/sections/Contact";
 
 export default function Home() {
   return (
@@ -23,7 +25,10 @@ export default function Home() {
         <About />
         <Experience />
         <Education />
+        <Contact />
       </main>
+
+      <Footer />
 
     </div>
   );
