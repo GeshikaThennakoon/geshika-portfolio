@@ -2,6 +2,8 @@
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 
+import VisualEffects from "@/components/animations/VisualEffects";
+
 import Hero from "@/components/sections/Hero";
 import Projects from "@/components/sections/Projects";
 import Services from "@/components/sections/Services";
@@ -14,6 +16,8 @@ import Contact from "@/components/sections/Contact";
 export default function Home() {
   return (
     <div className="min-h-screen overflow-x-clip">
+
+      <VisualEffects />
 
       <Navbar />
 
