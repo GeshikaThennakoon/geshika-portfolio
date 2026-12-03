@@ -74,7 +74,7 @@ export default function About() {
 
   {/* Profile Image */}
   <Image
-    src="/images/profile/profile.png"
+    src="/images/profile/profile.webp"
     alt="Geshika Thennakoon"
     fill
     sizes="(max-width: 1024px) 100vw, 40vw"
