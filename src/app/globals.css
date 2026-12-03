@@ -5,6 +5,154 @@
    Design Tokens
 ========================= */
 
+
+/* =========================================
+   PREMIUM PORTFOLIO VISUAL EFFECTS
+========================================= */
+
+/* Cursor spotlight */
+
+.cursor-spotlight {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+
+  --mouse-x: 50%;
+  --mouse-y: 50%;
+
+  background: radial-gradient(
+    450px circle at var(--mouse-x) var(--mouse-y),
+    rgba(197, 250, 69, 0.045),
+    transparent 80%
+  );
+
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+/* Text selection */
+
+::selection {
+  background: #c5fa45;
+  color: #070807;
+}
+
+/* Custom scrollbar */
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070807;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #353d24;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c5fa45;
+}
+
+/* Dark browser controls */
+
+html {
+  color-scheme: dark;
+}
+
+/* Smooth card interactions */
+
+.bento-card {
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .bento-card:hover {
+    border-color: rgba(197, 250, 69, 0.3);
+
+    box-shadow:
+      0 0 35px rgba(197, 250, 69, 0.035),
+      0 15px 35px rgba(0, 0, 0, 0.18);
+  }
+}
+
+/* Keyboard accessibility */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #c5fa45;
+  outline-offset: 4px;
+}
+
+/* Button micro-interactions */
+
+button:not(:disabled):active {
+  scale: 0.98;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Disable spotlight on touch devices */
+
+@media (hover: none), (pointer: coarse) {
+  .cursor-spotlight {
+    display: none;
+  }
+}
+
+/* Accessibility: reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .cursor-spotlight {
+    display: none;
+  }
+}
+
+/* Mobile typography refinements */
+
+@media (max-width: 640px) {
+  main section {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  main section h2 {
+    font-size: clamp(2rem, 8vw, 2.75rem);
+    line-height: 1.1;
+    overflow-wrap: break-word;
+  }
+
+  .bento-card {
+    min-width: 0;
+  }
+}
+
+
 /* Prevent browser autofill from breaking the dark theme */
 
 input:-webkit-autofill,
