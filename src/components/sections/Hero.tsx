@@ -164,7 +164,7 @@ export default function Hero() {
 
             {/* Hero Image */}
             <Image
-              src="/images/hero/developer.png"
+              src="/images/hero/developer.webp"
               alt="Illustration of a software developer working on a laptop"
               fill
               priority
